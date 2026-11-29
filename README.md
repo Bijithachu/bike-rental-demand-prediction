@@ -38,7 +38,7 @@ The dataset contains historical bike rental information with features related to
 
 
 
-\*\*Important features:\*\*
+\*\*Important Features:\*\*
 
 
 
@@ -104,11 +104,15 @@ The dataset contains historical bike rental information with features related to
 
 \### 1. Data Collection
 
+
+
 Collected the bike rental dataset for analysis and prediction.
 
 
 
 \### 2. Exploratory Data Analysis (EDA)
+
+
 
 \- Understanding dataset structure.
 
@@ -126,7 +130,11 @@ Collected the bike rental dataset for analysis and prediction.
 
 \### 3. Data Visualization
 
+
+
 Created visualizations to understand:
+
+
 
 \- Bike rental trends over time.
 
@@ -142,6 +150,8 @@ Created visualizations to understand:
 
 \### 4. Data Preprocessing
 
+
+
 \- Handling missing values.
 
 \- Removing duplicate records where necessary.
@@ -156,13 +166,17 @@ Created visualizations to understand:
 
 \### 5. Model Building
 
+
+
 Developed a Machine Learning model to predict bike rental demand using the selected input features.
 
 
 
 \### 6. Model Evaluation
 
-Evaluated model performance using appropriate regression evaluation metrics such as:
+
+
+Evaluated model performance using regression evaluation metrics such as:
 
 
 
@@ -177,6 +191,8 @@ Evaluated model performance using appropriate regression evaluation metrics such
 
 
 \### 7. Streamlit Deployment
+
+
 
 Created a Streamlit web application that allows users to enter different input values and predict bike rental demand.
 
@@ -270,27 +286,15 @@ Bike-Rental-Demand-Prediction/
 
 ├── Bike\_Rental\_EDA.ipynb
 
-│
-
 ├── app.py
-
-│
 
 ├── bike\_demand\_model.pkl
 
-│
-
 ├── requirements.txt
-
-│
 
 ├── .gitignore
 
-│
-
 ├── .gitattributes
-
-│
 
 └── README.md
 
@@ -302,7 +306,7 @@ Bike-Rental-Demand-Prediction/
 
 
 
-Add your actual model evaluation results here after finalizing your model.
+Add your actual model evaluation results after finalizing your model.
 
 
 
