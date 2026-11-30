@@ -14,23 +14,23 @@ The main objective of this project is to analyze historical bike rental data and
 
 
 
-\## 🎯 Project Objectives
+## 🎯 Project Objectives
 
 
 
-\- Predict bike rental demand using Machine Learning.
+- Predict bike rental demand using Machine Learning.
 
-\- Analyze factors affecting bike rental demand.
+- Analyze factors affecting bike rental demand.
 
-\- Understand the impact of weather, season, and time.
+- Understand the impact of weather, season, and time.
 
-\- Identify patterns and trends in bike rental activities.
+- Identify patterns and trends in bike rental activities.
 
-\- Help improve bike availability and resource planning.
+- Help improve bike availability and resource planning.
 
 
 
-\## 📊 Dataset Description
+## 📊 Dataset Description
 
 
 
