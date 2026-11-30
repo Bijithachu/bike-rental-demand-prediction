@@ -74,35 +74,35 @@ The dataset contains historical bike rental information with features related to
 
 
 
-\## 🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 
 
-\- Python
+- Python
 
-\- Pandas
+- Pandas
 
-\- NumPy
+- NumPy
 
-\- Matplotlib
+- Matplotlib
 
-\- Seaborn
+- Seaborn
 
-\- Scikit-learn
+- Scikit-learn
 
-\- Jupyter Notebook
+- Jupyter Notebook
 
-\- Streamlit
+- Streamlit
 
-\- Joblib
-
-
-
-\## 🔍 Project Workflow
+- Joblib
 
 
 
-\### 1. Data Collection
+## 🔍 Project Workflow
+
+
+
+### 1. Data Collection
 
 
 
@@ -110,25 +110,25 @@ Collected the bike rental dataset for analysis and prediction.
 
 
 
-\### 2. Exploratory Data Analysis (EDA)
+### 2. Exploratory Data Analysis (EDA)
 
 
 
-\- Understanding dataset structure.
+- Understanding dataset structure.
 
-\- Checking columns and data types.
+- Checking columns and data types.
 
-\- Identifying missing values.
+- Identifying missing values.
 
-\- Checking duplicate records.
+- Checking duplicate records.
 
-\- Detecting and handling outliers.
+- Detecting and handling outliers.
 
-\- Analyzing relationships between features.
+- Analyzing relationships between features.
 
 
 
-\### 3. Data Visualization
+### 3. Data Visualization
 
 
 
@@ -136,35 +136,35 @@ Created visualizations to understand:
 
 
 
-\- Bike rental trends over time.
+- Bike rental trends over time.
 
-\- Seasonal rental patterns.
+- Seasonal rental patterns.
 
-\- Impact of weather conditions.
+- Impact of weather conditions.
 
-\- Hourly and daily rental demand.
+- Hourly and daily rental demand.
 
-\- Correlation between numerical features.
-
-
-
-\### 4. Data Preprocessing
+- Correlation between numerical features.
 
 
 
-\- Handling missing values.
-
-\- Removing duplicate records where necessary.
-
-\- Handling categorical variables.
-
-\- Feature engineering.
-
-\- Feature scaling where required.
+### 4. Data Preprocessing
 
 
 
-\### 5. Model Building
+- Handling missing values.
+
+- Removing duplicate records where necessary.
+
+- Handling categorical variables.
+
+- Feature engineering.
+
+- Feature scaling where required.
+
+
+
+### 5. Model Building
 
 
 
@@ -172,7 +172,7 @@ Developed a Machine Learning model to predict bike rental demand using the selec
 
 
 
-\### 6. Model Evaluation
+### 6. Model Evaluation
 
 
 
@@ -180,17 +180,17 @@ Evaluated model performance using regression evaluation metrics such as:
 
 
 
-\- MAE (Mean Absolute Error)
+- MAE (Mean Absolute Error)
 
-\- MSE (Mean Squared Error)
+- MSE (Mean Squared Error)
 
-\- RMSE (Root Mean Squared Error)
+- RMSE (Root Mean Squared Error)
 
-\- R² Score
+- R² Score
 
 
 
-\### 7. Streamlit Deployment
+### 7. Streamlit Deployment
 
 
 
@@ -198,7 +198,7 @@ Created a Streamlit web application that allows users to enter different input v
 
 
 
-\## 🚀 How to Run the Project Locally
+## 🚀 How to Run the Project Locally
 
 
 
@@ -206,7 +206,7 @@ Follow these steps to run the project on your computer.
 
 
 
-\*\*Step 1: Clone the repository\*\*
+**Step 1: Clone the repository**
 
 
 
@@ -218,7 +218,7 @@ git clone https://github.com/Bijithachu/bike-rental-demand-prediction.git
 
 
 
-\*\*Step 2: Navigate to the project folder\*\*
+**Step 2: Navigate to the project folder\*\*
 
 
 
@@ -230,7 +230,7 @@ cd bike-rental-demand-prediction
 
 
 
-\*\*Step 3: Install required libraries\*\*
+**Step 3: Install required libraries**
 
 
 
@@ -242,7 +242,7 @@ pip install -r requirements.txt
 
 
 
-\*\*Step 4: Run the Streamlit application\*\*
+**Step 4: Run the Streamlit application**
 
 
 
@@ -254,7 +254,7 @@ python -m streamlit run app.py
 
 
 
-\*\*Step 5: Open the application\*\*
+**Step 5: Open the application**
 
 
 
@@ -274,7 +274,7 @@ Open this URL in your browser to use the application.
 
 
 
-\## 📁 Project Structure
+## 📁 Project Structure
 
 
 
@@ -302,7 +302,7 @@ Bike-Rental-Demand-Prediction/
 
 
 
-\## 📈 Model Performance
+## 📈 Model Performance
 
 
 
@@ -324,7 +324,7 @@ Add your actual model evaluation results after finalizing your model.
 
 
 
-\## 💻 Streamlit Application
+## 💻 Streamlit Application
 
 
 
@@ -332,45 +332,45 @@ The project includes an interactive Streamlit application where users can:
 
 
 
-\- Enter weather and environmental conditions.
+- Enter weather and environmental conditions.
 
-\- Select season and time-related information.
+- Select season and time-related information.
 
-\- Provide temperature, humidity, and wind speed.
+- Provide temperature, humidity, and wind speed.
 
-\- Get predicted bike rental demand.
-
-
-
-\## 🔮 Future Improvements
+- Get predicted bike rental demand.
 
 
 
-\- Improve prediction accuracy through hyperparameter tuning.
-
-\- Experiment with different regression algorithms.
-
-\- Add more time-based features.
-
-\- Improve the Streamlit dashboard.
-
-\- Deploy the application online.
+## 🔮 Future Improvements
 
 
 
-\## 👨‍💻 Author
+- Improve prediction accuracy through hyperparameter tuning.
+
+- Experiment with different regression algorithms.
+
+- Add more time-based features.
+
+- Improve the Streamlit dashboard.
+
+- Deploy the application online.
 
 
 
-\*\*Bijith\*\*
+## 👨‍💻 Author
 
 
 
-GitHub: \[@Bijithachu](https://github.com/Bijithachu)
+**Bijith**
 
 
 
-\---
+GitHub: [@Bijithachu](https://github.com/Bijithachu)
+
+
+
+---
 
 
 
