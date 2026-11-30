@@ -36,41 +36,23 @@ The main objective of this project is to analyze historical bike rental data and
 
 The dataset contains historical bike rental information with features related to date, time, weather, and environmental conditions.
 
-
-
-**Important Features:**
-
-
+### Important Features
 
 | Feature | Description |
+|:---|:---|
+| `season` | Season of the year |
+| `yr` | Year |
+| `mnth` | Month |
+| `hr` | Hour of the day |
+| `holiday` | Whether the day is a holiday |
+| `weekday` | Day of the week |
+| `workingday` | Whether it is a working day |
+| `weathersit` | Weather condition |
+| `temp` | Temperature |
+| `atemp` | Feeling temperature |
+| `hum` | Humidity |
+| `windspeed` | Wind speed |
 
-|---|---|
-
-| season | Season of the year |
-
-| yr | Year |
-
-| mnth | Month |
-
-| hr | Hour of the day |
-
-| holiday | Whether the day is a holiday |
-
-| weekday | Day of the week |
-
-| workingday | Whether it is a working day |
-
-| weathersit | Weather condition |
-
-| temp | Temperature |
-
-| atemp | Feeling temperature |
-
-| hum | Humidity |
-
-| windspeed | Wind speed |
-
-| cnt | Total bike rentals (Target) |
 
 
 
