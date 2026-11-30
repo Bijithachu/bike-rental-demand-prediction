@@ -38,7 +38,7 @@ The dataset contains historical bike rental information with features related to
 
 
 
-\*\*Important Features:\*\*
+**Important Features:**
 
 
 
