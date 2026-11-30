@@ -218,7 +218,7 @@ git clone https://github.com/Bijithachu/bike-rental-demand-prediction.git
 
 
 
-**Step 2: Navigate to the project folder\*\*
+**Step 2: Navigate to the project folder**
 
 
 
